@@ -1,0 +1,30 @@
+{
+    "candidate_id": "CAND-10492",
+    "session_duration_seconds": 303,
+    "raw_cues_averages": {
+        "visual": {
+            "smile_score": 0.8,
+            "eye_opening_distance": 0.39,
+            "lip_corner_distance": 0.68,
+            "fer2013_primary_emotion": "happy"
+        },
+        "audio": {
+            "average_pitch_hz": 126.5,
+            "intensity_db": 70.0
+        },
+        "lexical": {
+            "vader_sentiment_compound": 0.65
+        }
+    },
+    "predicted_traits": {
+        "stress_resistance": 75.2,
+        "passion": 90.4,
+        "confidence": 83.1,
+        "cooperation": 93.8,
+        "leadership": 88.9,
+        "eye_contact": 90.2,
+        "general_overall": 86.9,
+        "hireability_score": 83.7
+    },
+    "recommendation": "Strongly Consider"
+}
